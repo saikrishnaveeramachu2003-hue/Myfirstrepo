@@ -1,3 +1,7 @@
 This is the S4 file 
 
 
+Class {
+
+  //logic
+}
